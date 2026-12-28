@@ -1,55 +1,89 @@
-<a href="https://keogo811.github.io/portfolio/"><img src="images/banniere.webp" alt="Keogo, Hugo Kingkeomanivong. Red Kitsune, sabre en main devant la lune, passe de l’encre à la couleur" width="100%"></a>
+<p><a href="https://keogo811.github.io/portfolio/en/"><img src="images/banniere.webp" alt="Keogo, Hugo Kingkeomanivong. Red Kitsune, sword in hand before the moon, turns from ink to colour" align="top" width="100%"></a><a href="https://keogo811.github.io/portfolio/en/"><img src="images/lien-portfolio-en.webp" alt="Visit my portfolio" align="top" width="33.33%"></a><a href="https://keogo811.github.io/portfolio/cv/Hugo-Kingkeomanivong-CV.pdf"><img src="images/lien-cv-en.webp" alt="Résumé, PDF in French" align="top" width="14.16%"></a><a href="https://www.linkedin.com/in/hugo-kingkeomanivong-151467296"><img src="images/lien-linkedin-en.webp" alt="LinkedIn" align="top" width="15.0%"></a><a href="mailto:hkingkeoman@gmail.com"><img src="images/lien-mail-en.webp" alt="E-mail" align="top" width="12.5%"></a><a href="README.fr.md"><img src="images/lien-langue-en.webp" alt="Lire cette page en français" align="top" width="25.0%"></a></p>
 
-<p align="center"><b><a href="https://keogo811.github.io/portfolio/">Mon portfolio</a></b> · <a href="https://keogo811.github.io/portfolio/cv/Hugo-Kingkeomanivong-CV.pdf">CV (PDF)</a> · <a href="https://www.linkedin.com/in/hugo-kingkeomanivong-151467296">LinkedIn</a> · <a href="mailto:hkingkeoman@gmail.com">E-mail</a> · <a href="README.en.md">English</a></p>
+🇫🇷 **[Cette page existe aussi en français.](README.fr.md)**
 
-**Étudiant en intelligence artificielle et développeur full-stack**, 21 ans, à Paris. J’étudie à Aivancity et je construis des applications complètes, de la base de données à l’écran. Le reste du temps, j’écris, je dessine et je crée des mondes.
+**I am an AI student and full-stack developer in Paris, 21 years old.** I build complete applications, from the database to the screen. The rest of the time I write, draw and create worlds.
 
-> **Je cherche un stage de 3 à 4 mois en 2027**, en full-stack, IA ou données, puis **une alternance dès la rentrée 2027**.
+> **I am looking for a 3 to 4 month internship in 2027**, in full-stack, AI or data, then **a work-study position from September 2027**.
 
-Ma règle : **une solution simple et fiable vaut mieux que vingt solutions complexes.** Pour chaque projet, je note la décision qui a compté et la limite que j’assume.
+<a href="https://keogo811.github.io/portfolio/en/"><img src="images/visite.webp" alt="The portfolio: AEGINS faces, a song in bloom, a mini-game, drawings and paintings" width="100%"></a>
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="images/titre-phares-fr-sombre.webp"><img src="images/titre-phares-fr-clair.webp" alt="Trois projets phares" height="46"></picture></h2>
+**This page is the workshop: what I decided, and what is still wrong. [My portfolio](https://keogo811.github.io/portfolio/en/) is the visit.** Talk to Alice, listen to my songs, play a mini-game, look at my drawings, and see everything I make in one place.
 
-<table>
-<tr>
-<td width="33%" valign="top">
-<a href="https://keogo811.github.io/portfolio/#aegins"><img src="images/aegins.webp" alt="AEGINS : les visages 3D d’Alice, Elise et Gloria" width="100%"></a><br>
-<b>Trois IA qui ne sont pas là pour te servir.</b> Elles se souviennent, oublient, tiennent un journal, et peuvent te dire non.<br><br>
-<a href="https://keogo811.github.io/portfolio/#aegins">Voir leurs visages</a> · <a href="https://github.com/Keogo811/AEGINS">Code</a>
-</td>
-<td width="33%" valign="top">
-<a href="https://keogo811.github.io/portfolio/#student-lighthouse"><img src="images/student-lighthouse.webp" alt="Student Lighthouse : un phare éclaire 885 fleurs, une par étudiant" width="100%"></a><br>
-<b>Quel étudiant appeler d’abord ?</b> 49 des 50 premiers signalements du modèle étaient justes, sur 885 étudiants qu’il n’avait jamais vus.<br><br>
-<a href="https://keogo811.github.io/portfolio/#student-lighthouse">Voir en détail</a> · <a href="https://github.com/Keogo811/student-lighthouse">Code</a>
-</td>
-<td width="33%" valign="top">
-<a href="https://keogo811.github.io/Ruins-Wrath/"><img src="images/ruins-wrath.webp" alt="Ruins Wrath : combats en 3D" width="100%"></a><br>
-<b>Une ville en fête se change en pierre.</b> Un jeu d’action en 3D, gratuit, dans le navigateur : huit chapitres et cinq titans.<br><br>
-<a href="https://keogo811.github.io/Ruins-Wrath/">Jouer</a> · <a href="https://github.com/Keogo811/Ruins-Wrath">Code</a>
-</td>
-</tr>
-</table>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="images/titre-phares-en-sombre.webp"><img src="images/titre-phares-en-clair.webp" alt="Three flagship projects" height="46"></picture></h2>
 
-| | Le contexte | La décision clé | La limite assumée |
-|---|---|---|---|
-| **AEGINS** | Ma recherche personnelle, commencée en 2023 : que devient une IA quand on lui donne un passé ? | Mesurer au lieu de croire. Un programme devine qui a écrit : 8 fois sur 10, et 7 sur 10 quand on lui cache les sujets. | Trois entités, peu de sessions : des observations, pas des preuves. Je ne prétends pas qu’elles sont conscientes. |
-| **Student Lighthouse** | Une université peut suivre 200 étudiants par semestre, sur environ 4 400. Fait en binôme. | Supprimer les notes du second semestre : elles flattaient le modèle, mais n’existent pas encore le jour où il faut appeler. | Le modèle ne voit que des chiffres. Il aide une équipe à décider, il ne rend pas de verdict. |
-| **Ruins Wrath** | La suite de Low Ruins. J’en suis l’auteur et le réalisateur, Claude écrit le code sous ma direction. | Marteler le bouton ne marche jamais : on pare au bon moment, et les ennemis finissent par prendre peur. | Clavier, souris et carte graphique obligatoires. Le jeu est violent, et toujours en cours. |
+I write the limits as they are. Some I accept, the others I am working on: every project here keeps improving.
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="images/titre-web-fr-sombre.webp"><img src="images/titre-web-fr-clair.webp" alt="Applications web" height="46"></picture></h2>
+<table><tr>
+<td width="38%" valign="top"><a href="https://keogo811.github.io/portfolio/en/#aegins"><img src="images/aegins.webp" alt="The 3D faces of Alice, Elise and Gloria" width="100%"></a><br><br><a href="https://keogo811.github.io/portfolio/en/#aegins">Talk to them</a> · <a href="https://github.com/Keogo811/AEGINS">Code</a> · <a href="https://github.com/Keogo811/AEGINS/blob/main/docs/rapport.md">Report</a></td>
+<td valign="top">
+
+### AEGINS
+
+<img src="images/tag-recherche-en.webp" alt="Research project" height="24"> <img src="images/tag-ia-en.webp" alt="AI" height="24"> <img src="images/tag-rag.webp" alt="RAG" height="24"> <img src="images/tag-llm.webp" alt="LLM" height="24"> <img src="images/tag-cours-en.webp" alt="In progress" height="24">
+
+**What becomes of an AI that is given a memory that works like a human’s?** Alice, Elise and Gloria are not assistants. They keep a diary, lose what did not matter, find it again when a word wakes it up, and can tell me no. It is my most personal project, started in 2023.
+
+**Key decision:** three kinds of memory instead of one long history. What was just said, the few moments that mattered, and old diary pages recalled by association (RAG). Then I check what I would like to believe: a program that reads their texts tells Alice from Elise **8 times out of 10**.
+
+**Limits:**
+- *Accepted:* three entities, few sessions. These are observations, not proof, and I do not claim they are conscious.
+- *Being fixed:* asked about days long gone, they make things up. Their mood is guessed from words, so it misses irony.
+
+</td></tr></table>
+<table><tr>
+<td width="38%" valign="top"><a href="https://keogo811.github.io/portfolio/en/#student-lighthouse"><img src="images/student-lighthouse.webp" alt="A beam sweeps 885 flowers, one per student" width="100%"></a><br><br><a href="https://keogo811.github.io/portfolio/en/#student-lighthouse">See the result</a> · <a href="https://github.com/Keogo811/student-lighthouse">Code</a> · <a href="https://github.com/Keogo811/student-lighthouse/blob/main/DECISIONS.md">Decisions</a></td>
+<td valign="top">
+
+### Student Lighthouse
+
+<img src="images/tag-ecole-en.webp" alt="School project" height="24"> <img src="images/tag-ml.webp" alt="Machine learning" height="24"> <img src="images/tag-donnees-en.webp" alt="Data" height="24"> <img src="images/tag-binome-en.webp" alt="Team of two" height="24"> <img src="images/tag-fini-en.webp" alt="Finished" height="24">
+
+**Which student should be called first?** Nearly one student in three drops out, and a support team can only follow 200 of them each semester, out of 4,400. Every call made to the wrong person is a student nobody reached.
+
+**Key decision:** throw away the best clues. Second-semester grades made the model look better, but they do not exist yet on the day of the call. We removed them, and an automatic test keeps them out. **49 of its first 50 alerts were right**, on 885 students it had never seen.
+
+**Limits:**
+- *Accepted:* it sees numbers, not grief, illness or family trouble. It ranks, a human decides.
+- *Not proven yet:* it learned from a single public dataset and has never been used in a real university. The next honest step is data from another school.
+
+</td></tr></table>
+<table><tr>
+<td width="38%" valign="top"><a href="https://keogo811.github.io/Ruins-Wrath/"><img src="images/ruins-wrath.webp" alt="Fights and titans from the game" width="100%"></a><br><br><a href="https://keogo811.github.io/Ruins-Wrath/">Play</a> · <a href="https://github.com/Keogo811/Ruins-Wrath">Code</a></td>
+<td valign="top">
+
+### Ruins Wrath
+
+<img src="images/tag-jeu-en.webp" alt="Video game" height="24"> <img src="images/tag-trois.webp" alt="3D" height="24"> <img src="images/tag-perso-en.webp" alt="Personal project" height="24"> <img src="images/tag-ligne-en.webp" alt="Online" height="24"> <img src="images/tag-cours-en.webp" alt="In progress" height="24">
+
+**A city in celebration turns to stone, and you run ahead of it.** A 3D action game that opens in a browser tab, free, with nothing to install: eight chapters, five titans, duels against seven masters. I am its author and director, Claude writes the code under my direction.
+
+**Key decision:** no game engine, and **fear changes sides**. It all stands on Three.js, with moves written like musical scores and characters built by Python scripts in Blender. And each enemy has its own courage: fight well and it breaks. They hesitate, panic one by one, then run from you.
+
+**Limits:**
+- *Accepted:* it needs a computer, a mouse and a real graphics card. No phone, and it is violent.
+- *Being fixed:* it is not finished. The titans and their cutscenes were reworked again on 27 December 2026.
+
+</td></tr></table>
+
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="images/titre-autres-en-sombre.webp"><img src="images/titre-autres-en-clair.webp" alt="More projects" height="46"></picture></h2>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <a href="https://rafael-app.vercel.app"><img src="images/institut-rafael.webp" alt="Institut Rafaël" width="100%"></a><br>
 <b>Institut Rafaël</b><br>
-Le portail de patients atteints de maladies chroniques. Projet d’équipe : j’étais designer de l’ensemble et développeur du portail patient, avec relectures et contrôles automatiques.<br><br>
-<a href="https://rafael-app.vercel.app">Démo</a> · <a href="https://github.com/alajemba-vik/rafael-patient-journey">Code</a>
+<img src="images/tag-equipe-en.webp" alt="Team project" height="24"> <img src="images/tag-sante-en.webp" alt="Health" height="24"> <img src="images/tag-web-en.webp" alt="Web app" height="24"><br><br>
+A shared space for patients with chronic illnesses and the people who care for them. I designed it and built the patient portal, in a team where a single failed check blocks your work.<br><br>
+<i>Limit: invented patients only. Real ones require certified hosting first.</i><br><br>
+<a href="https://rafael-app.vercel.app">Demo</a> · <a href="https://github.com/alajemba-vik/rafael-patient-journey">Code</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://gradeeting.netlify.app"><img src="images/gradeeting.webp" alt="Gradeeting" width="100%"></a><br>
 <b>Gradeeting</b><br>
-Faire connaissance dans une école où l’on ne connaît personne. 42 volontaires, plus de 1 000 visites, installé sur le serveur du bureau des étudiants.<br><br>
+<img src="images/tag-etudiants-en.webp" alt="Student life" height="24"> <img src="images/tag-web-en.webp" alt="Web app" height="24"> <img src="images/tag-ligne-en.webp" alt="Online" height="24"><br><br>
+Arriving in a school where you know no one is hard. Here, 42 volunteers introduce themselves, and you break the ice with a kind anonymous note or a mini-game. Over 1,000 visits, on the student union’s server.<br><br>
+<i>Limit: nothing slows down mass messages yet, only human review. To be fixed.</i><br><br>
 <a href="https://gradeeting.netlify.app">Site</a> · <a href="https://github.com/Keogo811/gradeeting">Code</a>
 </td>
 </tr>
@@ -57,59 +91,70 @@ Faire connaissance dans une école où l’on ne connaît personne. 42 volontair
 <td width="50%" valign="top">
 <a href="https://kaion-mauve.vercel.app"><img src="images/kaion.webp" alt="Kaion" width="100%"></a><br>
 <b>Kaion</b><br>
-Mon lecteur de musique, sans publicité. Chaque chanson y fait pousser sa fleur, dessinée par son propre son. Paroles suivies, traduites, et en romaji.<br><br>
-<a href="https://kaion-mauve.vercel.app">Écouter</a> · <a href="https://github.com/Keogo811/kaion">Code</a>
+<img src="images/tag-musique-en.webp" alt="Music" height="24"> <img src="images/tag-web-en.webp" alt="Web app" height="24"> <img src="images/tag-perso-en.webp" alt="Personal project" height="24"> <img src="images/tag-ligne-en.webp" alt="Online" height="24"><br><br>
+The music player I wanted, with no ads. Each song grows a red spider lily drawn from its own sound, and the riverbank below is the whole song. Lyrics follow the voice, with translation and romaji.<br><br>
+<i>Limit: 1 GB of free storage, about 190 songs. Accepted: zero budget was the rule.</i><br><br>
+<a href="https://kaion-mauve.vercel.app">Listen</a> · <a href="https://github.com/Keogo811/kaion">Code</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://kriegsenki.keogo.workers.dev"><img src="images/krieg-senki.webp" alt="Krieg Senki" width="100%"></a><br>
 <b>Krieg Senki</b><br>
-Deux jumeaux traversent les siècles et les guerres. Je les écris, et j’ai construit le site qui les raconte : frise des arcs, historique des versions, export EPUB et PDF.<br><br>
-<a href="https://kriegsenki.keogo.workers.dev">Lire</a> · <a href="https://github.com/Keogo811/kriegsenki">Code</a>
+<img src="images/tag-ecriture-en.webp" alt="Writing" height="24"> <img src="images/tag-web-en.webp" alt="Web app" height="24"> <img src="images/tag-perso-en.webp" alt="Personal project" height="24"> <img src="images/tag-ligne-en.webp" alt="Online" height="24"><br><br>
+Twins cross centuries and wars. I write their story, in French, and built the place where it is read: a timeline, reading settings, and a writing room where every version can be recovered.<br><br>
+<i>Limit: checked by hand at every step, no automatic tests yet. To be fixed.</i><br><br>
+<a href="https://kriegsenki.keogo.workers.dev">Read</a> · <a href="https://github.com/Keogo811/kriegsenki">Code</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://peasant-form.vercel.app"><img src="images/peasant-form.webp" alt="Peasant Form" width="100%"></a><br>
 <b>Peasant Form</b><br>
-Marre de Google Forms ? Le mien est gratuit, sans pistage, avec sept thèmes et un tableau de bord pour les réponses.<br><br>
-<a href="https://peasant-form.vercel.app">Essayer</a> · <a href="https://github.com/Keogo811/peasant-form">Code</a>
+<img src="images/tag-web-en.webp" alt="Web app" height="24"> <img src="images/tag-donnees-en.webp" alt="Data" height="24"> <img src="images/tag-perso-en.webp" alt="Personal project" height="24"> <img src="images/tag-ligne-en.webp" alt="Online" height="24"><br><br>
+Tired of Google Forms? So was I. Seven themes, from Japanese to Byzantine, and a dashboard with median, deviation, radar and word cloud, all drawn without a chart library.<br><br>
+<i>Limit: no “forgot password” yet. To be fixed.</i><br><br>
+<a href="https://peasant-form.vercel.app">Try it</a> · <a href="https://github.com/Keogo811/peasant-form">Code</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Keogo811/bubble-up"><img src="images/bubble-up.webp" alt="Bubble Up" width="100%"></a><br>
 <b>Bubble Up</b><br>
-Le site d’une association de jeu du 13<sup>e</sup> arrondissement de Paris, fait bénévolement : événements, profils, discussion en direct.<br><br>
+<img src="images/tag-asso-en.webp" alt="Volunteer work" height="24"> <img src="images/tag-web-en.webp" alt="Web app" height="24"> <img src="images/tag-cours-en.webp" alt="In progress" height="24"><br><br>
+The site of a gaming association in Paris: events, profiles, live chat. My first design was dull, the second only for insiders. I threw both away, and the third one stayed.<br><br>
+<i>Limit: not online yet, and its matching game still runs on made-up profiles.</i><br><br>
 <a href="https://github.com/Keogo811/bubble-up">Code</a>
 </td>
 </tr>
-</table>
-
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="images/titre-mondes-fr-sombre.webp"><img src="images/titre-mondes-fr-clair.webp" alt="Jeux" height="46"></picture></h2>
-
-<table>
 <tr>
 <td width="50%" valign="top">
 <a href="https://keogo811.github.io/Low-Ruins/"><img src="images/low-ruins.webp" alt="Low Ruins" width="100%"></a><br>
 <b>Low Ruins</b><br>
-Horreur à la première personne. Le ciel s’est brisé comme un miroir, et ta petite sœur est quelque part dessous. Cinq arcs, deux fins.<br><br>
-<a href="https://keogo811.github.io/Low-Ruins/">Jouer</a> · <a href="https://github.com/Keogo811/Low-Ruins">Code</a>
+<img src="images/tag-jeu-en.webp" alt="Video game" height="24"> <img src="images/tag-horreur-en.webp" alt="Horror" height="24"> <img src="images/tag-trois.webp" alt="3D" height="24"> <img src="images/tag-fini-en.webp" alt="Finished" height="24"><br><br>
+The sky broke like a mirror, and your little sister is somewhere below. First-person horror, five arcs, two endings. I directed, an AI wrote the code: two days, seventeen versions.<br><br>
+<i>Limit: computer only, keyboard and mouse. Accepted.</i><br><br>
+<a href="https://keogo811.github.io/Low-Ruins/">Play</a> · <a href="https://github.com/Keogo811/Low-Ruins">Code</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://keogo811.github.io/La_Colonie/"><img src="images/la-colonie.webp" alt="La Colonie" width="100%"></a><br>
 <b>La Colonie</b><br>
-Un jeu narratif tiré de mon roman. Tu élèves l’héritière d’un duché, et tout ce que tu lui apprends, elle le refera un jour à sa façon.<br><br>
-<a href="https://keogo811.github.io/La_Colonie/">Jouer</a> · <a href="https://github.com/Keogo811/La_Colonie">Code</a>
+<img src="images/tag-jeu-en.webp" alt="Video game" height="24"> <img src="images/tag-pixel.webp" alt="Pixel art" height="24"> <img src="images/tag-roman-en.webp" alt="From my novel" height="24"> <img src="images/tag-cours-en.webp" alt="In progress" height="24"><br><br>
+You raise the heir of a duchy you came to betray. Everything you teach her, she will do one day in her own way. Fifteen chapters, in French, with every picture drawn by code.<br><br>
+<i>Limit: one of its routes is on hold, and the final portraits are still to come.</i><br><br>
+<a href="https://keogo811.github.io/La_Colonie/">Play</a> · <a href="https://github.com/Keogo811/La_Colonie">Code</a>
 </td>
 </tr>
 </table>
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="images/titre-outils-fr-sombre.webp"><img src="images/titre-outils-fr-clair.webp" alt="Mes outils" height="46"></picture></h2>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="images/titre-outils-en-sombre.webp"><img src="images/titre-outils-en-clair.webp" alt="My tools, and what I did with them" height="46"></picture></h2>
 
-| | |
-|---|---|
-| **Langages** | Python, JavaScript, TypeScript, SQL, HTML, CSS |
-| **IA et données** | scikit-learn, PyTorch, pandas, Streamlit, Ollama, Groq, ChromaDB |
-| **Web** | React, Vite, FastAPI, Flask, PostgreSQL (Supabase, Neon), Firebase |
-| **Livrer proprement** | Git, pull requests, pytest, Playwright, Docker, Cloudflare, Vercel, Netlify, Render, Linux |
-| **Jeux** | Three.js, WebGL, Blender piloté en Python |
+| | Tools | What for |
+|---|---|---|
+| **AI and language models** | Python, Ollama, Groq, ChromaDB, bge-m3, SQLite | A memory that forgets, recall by association (RAG), and a test to check the result. *AEGINS* |
+| **Data and machine learning** | scikit-learn, pandas, NumPy, Streamlit, Matplotlib, Plotly | A pipeline with no leak from the future, three models compared, a dashboard. *Student Lighthouse* |
+| **Back end and databases** | Flask, FastAPI, SQL, PostgreSQL (Supabase, Neon), Firebase, Vercel Functions | Access rules on every row, accounts, moderation. *Gradeeting, Krieg Senki, Peasant Form, Institut Rafaël* |
+| **Front end** | JavaScript, TypeScript, React, Vite, HTML, CSS, SVG, Web Audio | A player that works offline, charts without a library, sites in two languages. *Kaion, Peasant Form* |
+| **3D and images** | Three.js, WebGL, Canvas, Blender driven by Python, pixel art drawn by code | Two 3D games, a pixel art novel, faces that react to words. *Ruins Wrath, Low Ruins, La Colonie, AEGINS* |
+| **Shipping** | Git, pull requests, GitHub Actions, pytest, Playwright, ESLint, Docker, Vercel, Cloudflare, Netlify, Render, GitHub Pages | 8 projects anyone can open right now, all on free plans. |
+| **Working with people** | Interface design, writing, code review, French, English (C1) | A design system for a health app, a team of students, an association. *Institut Rafaël, Bubble Up* |
 
-<p align="center"><b>Un stage, un projet, ou juste envie de parler d’un arc qui t’a plu ?</b><br><a href="mailto:hkingkeoman@gmail.com">hkingkeoman@gmail.com</a></p>
+<h3 align="center">An internship, a project, or just an arc you liked?</h3>
+<p align="center"><b><a href="mailto:hkingkeoman@gmail.com">hkingkeoman@gmail.com</a></b><br>
+<a href="https://keogo811.github.io/portfolio/en/">Portfolio</a> · <a href="https://www.linkedin.com/in/hugo-kingkeomanivong-151467296">LinkedIn</a> · <a href="https://keogo811.github.io/portfolio/cv/Hugo-Kingkeomanivong-CV.pdf">Résumé</a> · <a href="https://www.instagram.com/keogo_11/">Instagram</a> · <a href="https://kaion-mauve.vercel.app">Kaion</a> · <a href="https://kriegsenki.keogo.workers.dev">Krieg Senki</a> · <a href="https://myanimelist.net/profile/Keogo">MyAnimeList</a></p>
