@@ -68,6 +68,23 @@ I write the limits as they are. Some I accept, the others I am working on: every
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="images/titre-autres-en-sombre.webp"><img src="images/titre-autres-en-clair.webp" alt="More projects" height="46"></picture></h2>
 
+<table><tr><td>
+<a href="https://keogo811.github.io/Low-Ruins-Remastered/"><img src="images/low-ruins-remastered.webp" alt="A stone soldier in the rain, a giant at play, a crystal hall and a giant eye over a red sea" width="100%"></a>
+
+### Low Ruins Remastered
+
+<picture><img src="images/tag-jeu-en.webp" alt="Video game" height="24"></picture> <picture><img src="images/tag-horreur-en.webp" alt="Horror" height="24"></picture> <picture><img src="images/tag-trois.webp" alt="3D" height="24"></picture> <picture><img src="images/tag-ligne-en.webp" alt="Online" height="24"></picture> <picture><img src="images/tag-cours-en.webp" alt="In progress" height="24"></picture>
+
+**The sky broke like a mirror, and your little sister is somewhere below.** A first-person horror game, free, in a browser tab. She walks ahead with a torch, plays hopscotch, notices your wounds. When there are two of her, look twice. I am its author and director, an AI writes the code under my direction.
+
+**Key decision:** start again from nothing. The original was finished and playable, with its two endings. I rebuilt it anyway, arc by arc, because fear needs places and monsters you believe in.
+
+*Being fixed:* two arcs out of five are rebuilt so far. It needs a computer, a mouse and a real graphics card.
+
+<a href="https://keogo811.github.io/Low-Ruins-Remastered/">Play</a> · <a href="https://github.com/Keogo811/Low-Ruins-Remastered">Code</a>
+
+</td></tr></table>
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -125,11 +142,11 @@ The site of a gaming association in Paris: events, profiles, live chat. My first
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://keogo811.github.io/Low-Ruins/"><img src="images/low-ruins.webp" alt="Low Ruins" width="100%"></a><br>
-<b>Low Ruins</b><br>
-<picture><img src="images/tag-jeu-en.webp" alt="Video game" height="24"></picture> <picture><img src="images/tag-horreur-en.webp" alt="Horror" height="24"></picture> <picture><img src="images/tag-trois.webp" alt="3D" height="24"></picture> <picture><img src="images/tag-fini-en.webp" alt="Finished" height="24"></picture><br><br>
-The sky broke like a mirror, and your little sister is somewhere below. First-person horror, five arcs, two endings. I directed, an AI wrote the code: two days, seventeen versions.<br><br>
-<i>Limit: computer only, keyboard and mouse. Accepted.</i><br><br>
+<a href="https://keogo811.github.io/Low-Ruins/"><img src="images/low-ruins.webp" alt="Low Ruins, the original" width="100%"></a><br>
+<b>Low Ruins, the original</b><br>
+<picture><img src="images/tag-jeu-en.webp" alt="Video game" height="24"></picture> <picture><img src="images/tag-horreur-en.webp" alt="Horror" height="24"></picture> <picture><img src="images/tag-trois.webp" alt="3D" height="24"></picture> <picture><img src="images/tag-fini-en.webp" alt="Finished" height="24"></picture> <picture><img src="images/tag-depasse-en.webp" alt="Outdated" height="24"></picture><br><br>
+The first version, made in two days and seventeen versions. The Remastered does everything better. This one keeps a single advantage: the whole story, five arcs and two endings.<br><br>
+<i>Limit: outdated. It stays online until the Remastered catches up.</i><br><br>
 <a href="https://keogo811.github.io/Low-Ruins/">Play</a> · <a href="https://github.com/Keogo811/Low-Ruins">Code</a>
 </td>
 <td width="50%" valign="top">
@@ -151,8 +168,8 @@ You raise the heir of a duchy you came to betray. Everything you teach her, she 
 | **Data and machine learning** | scikit-learn, pandas, NumPy, Streamlit, Matplotlib, Plotly | A pipeline with no leak from the future, two models measured against a naive baseline, a dashboard. *Student Lighthouse* |
 | **Back end and databases** | Flask, FastAPI, SQL, PostgreSQL (Supabase, Neon), Firebase, Vercel Functions | Access rules on every row, accounts, moderation. *Gradeeting, Krieg Senki, Peasant Form, Institut Rafaël* |
 | **Front end** | JavaScript, TypeScript, React, Vite, HTML, CSS, SVG, Web Audio | A player that works offline, charts without a library, sites in two languages. *Kaion, Peasant Form* |
-| **3D and images** | Three.js, WebGL, Canvas, Blender driven by Python, pixel art drawn by code | Two 3D games, a pixel art novel, faces that react to words. *Ruins Wrath, Low Ruins, La Colonie, AEGINS* |
-| **Shipping** | Git, pull requests, GitHub Actions, pytest, Playwright, Oxlint, Docker, Vercel, Cloudflare, Netlify, Render, GitHub Pages | 8 projects anyone can open right now, all on free plans. |
+| **3D and images** | Three.js, WebGL, Canvas, Blender driven by Python, pixel art drawn by code | 3D games, a pixel art novel, faces that react to words. *Ruins Wrath, Low Ruins Remastered, La Colonie, AEGINS* |
+| **Shipping** | Git, pull requests, GitHub Actions, pytest, Playwright, Oxlint, Docker, Vercel, Cloudflare, Netlify, Render, GitHub Pages | 9 projects anyone can open right now, all on free plans. |
 | **Working with people** | Interface design, writing, code review, French, English (C1) | A design system for a health app, a team of students, an association. *Institut Rafaël, Bubble Up* |
 
 <h3 align="center">An internship, a project, or just an arc you liked?</h3>

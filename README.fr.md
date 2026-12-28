@@ -68,6 +68,23 @@ J’écris les limites comme elles sont. J’en assume certaines, je travaille s
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="images/titre-autres-fr-sombre.webp"><img src="images/titre-autres-fr-clair.webp" alt="D’autres projets" height="46"></picture></h2>
 
+<table><tr><td>
+<a href="https://keogo811.github.io/Low-Ruins-Remastered/"><img src="images/low-ruins-remastered.webp" alt="Un soldat de pierre sous la pluie, un géant qui joue, une salle de cristal et un œil géant sur une mer rouge" width="100%"></a>
+
+### Low Ruins Remastered
+
+<picture><img src="images/tag-jeu-fr.webp" alt="Jeu vidéo" height="24"></picture> <picture><img src="images/tag-horreur-fr.webp" alt="Horreur" height="24"></picture> <picture><img src="images/tag-trois.webp" alt="3D" height="24"></picture> <picture><img src="images/tag-ligne-fr.webp" alt="En ligne" height="24"></picture> <picture><img src="images/tag-cours-fr.webp" alt="En cours" height="24"></picture>
+
+**Le ciel s’est brisé comme un miroir, et ta petite sœur est quelque part dessous.** Un jeu d’horreur à la première personne, gratuit, dans un onglet. Elle marche devant avec sa torche, joue à la marelle, remarque tes blessures. Quand elles sont deux, regarde deux fois. J’en suis l’auteur et le réalisateur, une IA écrit le code sous ma direction.
+
+**Décision clé&nbsp;:** tout recommencer. L’original était fini et jouable, avec ses deux fins. Je le refais quand même, arc par arc, parce que la peur a besoin de lieux et de monstres auxquels on croit.
+
+*En correction&nbsp;:* deux arcs sur cinq sont refaits pour l’instant. Il faut un ordinateur, une souris et une vraie carte graphique.
+
+<a href="https://keogo811.github.io/Low-Ruins-Remastered/">Jouer</a> · <a href="https://github.com/Keogo811/Low-Ruins-Remastered">Code</a>
+
+</td></tr></table>
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -125,11 +142,11 @@ Le site d’une association de jeu parisienne : événements, profils, discussi
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://keogo811.github.io/Low-Ruins/"><img src="images/low-ruins.webp" alt="Low Ruins" width="100%"></a><br>
-<b>Low Ruins</b><br>
-<picture><img src="images/tag-jeu-fr.webp" alt="Jeu vidéo" height="24"></picture> <picture><img src="images/tag-horreur-fr.webp" alt="Horreur" height="24"></picture> <picture><img src="images/tag-trois.webp" alt="3D" height="24"></picture> <picture><img src="images/tag-fini-fr.webp" alt="Terminé" height="24"></picture><br><br>
-Le ciel s’est brisé comme un miroir, et ta petite sœur est quelque part dessous. Horreur à la première personne, cinq arcs, deux fins. Je dirigeais, une IA écrivait le code : deux jours, dix-sept versions.<br><br>
-<i>Limite&nbsp;: sur ordinateur seulement, clavier et souris. Assumée.</i><br><br>
+<a href="https://keogo811.github.io/Low-Ruins/"><img src="images/low-ruins.webp" alt="Low Ruins, l’original" width="100%"></a><br>
+<b>Low Ruins, l’original</b><br>
+<picture><img src="images/tag-jeu-fr.webp" alt="Jeu vidéo" height="24"></picture> <picture><img src="images/tag-horreur-fr.webp" alt="Horreur" height="24"></picture> <picture><img src="images/tag-trois.webp" alt="3D" height="24"></picture> <picture><img src="images/tag-fini-fr.webp" alt="Terminé" height="24"></picture> <picture><img src="images/tag-depasse-fr.webp" alt="Dépassé" height="24"></picture><br><br>
+La première version, faite en deux jours et dix-sept versions. Le Remastered fait tout mieux. Celle-ci garde un seul avantage : toute l’histoire, cinq arcs et deux fins.<br><br>
+<i>Limite&nbsp;: dépassé. Il reste en ligne jusqu’à ce que le Remastered le rattrape.</i><br><br>
 <a href="https://keogo811.github.io/Low-Ruins/">Jouer</a> · <a href="https://github.com/Keogo811/Low-Ruins">Code</a>
 </td>
 <td width="50%" valign="top">
@@ -151,8 +168,8 @@ Tu élèves l’héritière d’un duché que tu es venue trahir. Tout ce que tu
 | **Données et machine learning** | scikit-learn, pandas, NumPy, Streamlit, Matplotlib, Plotly | Une chaîne sans fuite venue du futur, deux modèles mesurés face à une référence naïve, un tableau de bord. *Student Lighthouse* |
 | **Serveur et bases de données** | Flask, FastAPI, SQL, PostgreSQL (Supabase, Neon), Firebase, Vercel Functions | Des règles d’accès sur chaque ligne, des comptes, de la modération. *Gradeeting, Krieg Senki, Peasant Form, Institut Rafaël* |
 | **Interface** | JavaScript, TypeScript, React, Vite, HTML, CSS, SVG, Web Audio | Un lecteur qui marche hors ligne, des graphiques sans bibliothèque, des sites en deux langues. *Kaion, Peasant Form* |
-| **3D et image** | Three.js, WebGL, Canvas, Blender piloté en Python, pixel art dessiné par le code | Deux jeux en 3D, un roman en pixel art, des visages qui réagissent aux mots. *Ruins Wrath, Low Ruins, La Colonie, AEGINS* |
-| **Mettre en ligne** | Git, pull requests, GitHub Actions, pytest, Playwright, Oxlint, Docker, Vercel, Cloudflare, Netlify, Render, GitHub Pages | 8 projets que n’importe qui peut ouvrir maintenant, tous sur des offres gratuites. |
+| **3D et image** | Three.js, WebGL, Canvas, Blender piloté en Python, pixel art dessiné par le code | Des jeux en 3D, un roman en pixel art, des visages qui réagissent aux mots. *Ruins Wrath, Low Ruins Remastered, La Colonie, AEGINS* |
+| **Mettre en ligne** | Git, pull requests, GitHub Actions, pytest, Playwright, Oxlint, Docker, Vercel, Cloudflare, Netlify, Render, GitHub Pages | 9 projets que n’importe qui peut ouvrir maintenant, tous sur des offres gratuites. |
 | **Travailler avec d’autres** | Design d’interface, écriture, relecture de code, français, anglais (C1) | Une charte graphique pour une application de santé, une équipe d’étudiants, une association. *Institut Rafaël, Bubble Up* |
 
 <h3 align="center">Un stage, un projet, ou juste un arc qui t’a plu ?</h3>
