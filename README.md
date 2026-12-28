@@ -148,7 +148,7 @@ You raise the heir of a duchy you came to betray. Everything you teach her, she 
 | | Tools | What for |
 |---|---|---|
 | **AI and language models** | Python, Ollama, Groq, ChromaDB, bge-m3, SQLite | A memory that forgets, recall by association (RAG), and a test to check the result. *AEGINS* |
-| **Data and machine learning** | scikit-learn, pandas, NumPy, Streamlit, Matplotlib, Plotly | A pipeline with no leak from the future, three models compared, a dashboard. *Student Lighthouse* |
+| **Data and machine learning** | scikit-learn, pandas, NumPy, Streamlit, Matplotlib, Plotly | A pipeline with no leak from the future, two models compared against chance, a dashboard. *Student Lighthouse* |
 | **Back end and databases** | Flask, FastAPI, SQL, PostgreSQL (Supabase, Neon), Firebase, Vercel Functions | Access rules on every row, accounts, moderation. *Gradeeting, Krieg Senki, Peasant Form, Institut Rafaël* |
 | **Front end** | JavaScript, TypeScript, React, Vite, HTML, CSS, SVG, Web Audio | A player that works offline, charts without a library, sites in two languages. *Kaion, Peasant Form* |
 | **3D and images** | Three.js, WebGL, Canvas, Blender driven by Python, pixel art drawn by code | Two 3D games, a pixel art novel, faces that react to words. *Ruins Wrath, Low Ruins, La Colonie, AEGINS* |

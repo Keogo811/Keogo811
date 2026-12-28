@@ -148,7 +148,7 @@ Tu élèves l’héritière d’un duché que tu es venue trahir. Tout ce que tu
 | | Outils | Pour quoi faire |
 |---|---|---|
 | **IA et modèles de langage** | Python, Ollama, Groq, ChromaDB, bge-m3, SQLite | Une mémoire qui oublie, un rappel par association (RAG), et un test pour vérifier. *AEGINS* |
-| **Données et machine learning** | scikit-learn, pandas, NumPy, Streamlit, Matplotlib, Plotly | Une chaîne sans fuite venue du futur, trois modèles comparés, un tableau de bord. *Student Lighthouse* |
+| **Données et machine learning** | scikit-learn, pandas, NumPy, Streamlit, Matplotlib, Plotly | Une chaîne sans fuite venue du futur, deux modèles comparés au hasard, un tableau de bord. *Student Lighthouse* |
 | **Serveur et bases de données** | Flask, FastAPI, SQL, PostgreSQL (Supabase, Neon), Firebase, Vercel Functions | Des règles d’accès sur chaque ligne, des comptes, de la modération. *Gradeeting, Krieg Senki, Peasant Form, Institut Rafaël* |
 | **Interface** | JavaScript, TypeScript, React, Vite, HTML, CSS, SVG, Web Audio | Un lecteur qui marche hors ligne, des graphiques sans bibliothèque, des sites en deux langues. *Kaion, Peasant Form* |
 | **3D et image** | Three.js, WebGL, Canvas, Blender piloté en Python, pixel art dessiné par le code | Deux jeux en 3D, un roman en pixel art, des visages qui réagissent aux mots. *Ruins Wrath, Low Ruins, La Colonie, AEGINS* |
