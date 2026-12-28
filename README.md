@@ -77,6 +77,8 @@ I write the limits as they are. Some I accept, the others I am working on: every
 
 **The sky broke like a mirror, and your little sister is somewhere below.** A first-person horror game, free, in a browser tab. She walks ahead with a torch, plays hopscotch, notices your wounds. When there are two of her, look twice. I am its author and director, an AI writes the code under my direction.
 
+<a href="https://keogo811.github.io/portfolio/en/#betes"><img src="images/monstres.webp" alt="Six monsters: the Watcher, the Seamstress, the Glazier, the Ringer, the Round and the Broken Neck" width="100%"></a>
+
 **Key decision:** start again from nothing. The original was finished and playable, with its two endings. I am rebuilding it anyway, arc by arc, because fear needs places and monsters you believe in.
 
 *Being fixed:* two arcs out of five are rebuilt so far. It needs a computer, a mouse and a real graphics card.
@@ -145,7 +147,7 @@ The site of a gaming association in Paris: events, profiles, live chat. My first
 <a href="https://keogo811.github.io/Low-Ruins/"><img src="images/low-ruins.webp" alt="Low Ruins, the original" width="100%"></a><br>
 <b>Low Ruins, the original</b><br>
 <picture><img src="images/tag-jeu-en.webp" alt="Video game" height="24"></picture> <picture><img src="images/tag-horreur-en.webp" alt="Horror" height="24"></picture> <picture><img src="images/tag-trois.webp" alt="3D" height="24"></picture> <picture><img src="images/tag-fini-en.webp" alt="Finished" height="24"></picture> <picture><img src="images/tag-depasse-en.webp" alt="Outdated" height="24"></picture><br><br>
-The first version, made in two days and seventeen versions. The Remastered does everything better. This one keeps a single advantage: the whole story, five arcs and two endings.<br><br>
+The first version. The Remastered does everything better. This one keeps a single advantage: the whole story, five arcs and two endings.<br><br>
 <i>Limit: outdated. It stays online until the Remastered catches up.</i><br><br>
 <a href="https://keogo811.github.io/Low-Ruins/">Play</a> · <a href="https://github.com/Keogo811/Low-Ruins">Code</a>
 </td>

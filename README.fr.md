@@ -77,6 +77,8 @@ J’écris les limites comme elles sont. J’en assume certaines, je travaille s
 
 **Le ciel s’est brisé comme un miroir, et ta petite sœur est quelque part dessous.** Un jeu d’horreur à la première personne, gratuit, dans un onglet. Elle marche devant avec sa torche, joue à la marelle, remarque tes blessures. Quand elles sont deux, regarde deux fois. J’en suis l’auteur et le réalisateur, une IA écrit le code sous ma direction.
 
+<a href="https://keogo811.github.io/portfolio/#betes"><img src="images/monstres.webp" alt="Six monstres : le Veilleur, la Couseuse, le Vitrier, le Sonneur, la Ronde et le Cou cassé" width="100%"></a>
+
 **Décision clé&nbsp;:** tout recommencer. L’original était fini et jouable, avec ses deux fins. Je le refais quand même, arc par arc, parce que la peur a besoin de lieux et de monstres auxquels on croit.
 
 *En correction&nbsp;:* deux arcs sur cinq sont refaits pour l’instant. Il faut un ordinateur, une souris et une vraie carte graphique.
@@ -145,7 +147,7 @@ Le site d’une association de jeu parisienne : événements, profils, discussi
 <a href="https://keogo811.github.io/Low-Ruins/"><img src="images/low-ruins.webp" alt="Low Ruins, l’original" width="100%"></a><br>
 <b>Low Ruins, l’original</b><br>
 <picture><img src="images/tag-jeu-fr.webp" alt="Jeu vidéo" height="24"></picture> <picture><img src="images/tag-horreur-fr.webp" alt="Horreur" height="24"></picture> <picture><img src="images/tag-trois.webp" alt="3D" height="24"></picture> <picture><img src="images/tag-fini-fr.webp" alt="Terminé" height="24"></picture> <picture><img src="images/tag-depasse-fr.webp" alt="Dépassé" height="24"></picture><br><br>
-La première version, faite en deux jours et dix-sept versions. Le Remastered fait tout mieux. Celle-ci garde un seul avantage : toute l’histoire, cinq arcs et deux fins.<br><br>
+La première version. Le Remastered fait tout mieux. Celle-ci garde un seul avantage : toute l’histoire, cinq arcs et deux fins.<br><br>
 <i>Limite&nbsp;: dépassé. Il reste en ligne jusqu’à ce que le Remastered le rattrape.</i><br><br>
 <a href="https://keogo811.github.io/Low-Ruins/">Jouer</a> · <a href="https://github.com/Keogo811/Low-Ruins">Code</a>
 </td>
