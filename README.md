@@ -77,7 +77,7 @@ I write the limits as they are. Some I accept, the others I am working on: every
 
 **The sky broke like a mirror, and your little sister is somewhere below.** A first-person horror game, free, in a browser tab. She walks ahead with a torch, plays hopscotch, notices your wounds. When there are two of her, look twice. I am its author and director, an AI writes the code under my direction.
 
-**Key decision:** start again from nothing. The original was finished and playable, with its two endings. I rebuilt it anyway, arc by arc, because fear needs places and monsters you believe in.
+**Key decision:** start again from nothing. The original was finished and playable, with its two endings. I am rebuilding it anyway, arc by arc, because fear needs places and monsters you believe in.
 
 *Being fixed:* two arcs out of five are rebuilt so far. It needs a computer, a mouse and a real graphics card.
 
