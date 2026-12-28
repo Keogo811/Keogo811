@@ -148,11 +148,11 @@ You raise the heir of a duchy you came to betray. Everything you teach her, she 
 | | Tools | What for |
 |---|---|---|
 | **AI and language models** | Python, Ollama, Groq, ChromaDB, bge-m3, SQLite | A memory that forgets, recall by association (RAG), and a test to check the result. *AEGINS* |
-| **Data and machine learning** | scikit-learn, pandas, NumPy, Streamlit, Matplotlib, Plotly | A pipeline with no leak from the future, two models compared against chance, a dashboard. *Student Lighthouse* |
+| **Data and machine learning** | scikit-learn, pandas, NumPy, Streamlit, Matplotlib, Plotly | A pipeline with no leak from the future, two models measured against a naive baseline, a dashboard. *Student Lighthouse* |
 | **Back end and databases** | Flask, FastAPI, SQL, PostgreSQL (Supabase, Neon), Firebase, Vercel Functions | Access rules on every row, accounts, moderation. *Gradeeting, Krieg Senki, Peasant Form, Institut Rafaël* |
 | **Front end** | JavaScript, TypeScript, React, Vite, HTML, CSS, SVG, Web Audio | A player that works offline, charts without a library, sites in two languages. *Kaion, Peasant Form* |
 | **3D and images** | Three.js, WebGL, Canvas, Blender driven by Python, pixel art drawn by code | Two 3D games, a pixel art novel, faces that react to words. *Ruins Wrath, Low Ruins, La Colonie, AEGINS* |
-| **Shipping** | Git, pull requests, GitHub Actions, pytest, Playwright, ESLint, Docker, Vercel, Cloudflare, Netlify, Render, GitHub Pages | 8 projects anyone can open right now, all on free plans. |
+| **Shipping** | Git, pull requests, GitHub Actions, pytest, Playwright, Oxlint, Docker, Vercel, Cloudflare, Netlify, Render, GitHub Pages | 8 projects anyone can open right now, all on free plans. |
 | **Working with people** | Interface design, writing, code review, French, English (C1) | A design system for a health app, a team of students, an association. *Institut Rafaël, Bubble Up* |
 
 <h3 align="center">An internship, a project, or just an arc you liked?</h3>
