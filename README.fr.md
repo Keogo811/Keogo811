@@ -20,7 +20,7 @@ J’écris les limites comme elles sont. J’en assume certaines, je travaille s
 
 ### AEGINS
 
-<img src="images/tag-recherche-fr.webp" alt="Projet de recherche" height="24"> <img src="images/tag-ia-fr.webp" alt="IA" height="24"> <img src="images/tag-rag.webp" alt="RAG" height="24"> <img src="images/tag-llm.webp" alt="LLM" height="24"> <img src="images/tag-cours-fr.webp" alt="En cours" height="24">
+<picture><img src="images/tag-recherche-fr.webp" alt="Projet de recherche" height="24"></picture> <picture><img src="images/tag-ia-fr.webp" alt="IA" height="24"></picture> <picture><img src="images/tag-rag.webp" alt="RAG" height="24"></picture> <picture><img src="images/tag-llm.webp" alt="LLM" height="24"></picture> <picture><img src="images/tag-cours-fr.webp" alt="En cours" height="24"></picture>
 
 **Que devient une IA quand on lui donne une mémoire au fonctionnement proche de l’Homme ?** Alice, Elise et Gloria ne sont pas des assistantes. Elles tiennent un journal, laissent partir ce qui comptait peu, le retrouvent quand un mot le réveille, et peuvent me dire non. C’est mon projet le plus personnel, commencé en 2023.
 
@@ -37,7 +37,7 @@ J’écris les limites comme elles sont. J’en assume certaines, je travaille s
 
 ### Student Lighthouse
 
-<img src="images/tag-ecole-fr.webp" alt="Projet d’école" height="24"> <img src="images/tag-ml.webp" alt="Machine learning" height="24"> <img src="images/tag-donnees-fr.webp" alt="Données" height="24"> <img src="images/tag-binome-fr.webp" alt="En binôme" height="24"> <img src="images/tag-fini-fr.webp" alt="Terminé" height="24">
+<picture><img src="images/tag-ecole-fr.webp" alt="Projet d’école" height="24"></picture> <picture><img src="images/tag-ml.webp" alt="Machine learning" height="24"></picture> <picture><img src="images/tag-donnees-fr.webp" alt="Données" height="24"></picture> <picture><img src="images/tag-binome-fr.webp" alt="En binôme" height="24"></picture> <picture><img src="images/tag-fini-fr.webp" alt="Terminé" height="24"></picture>
 
 **Quel étudiant appeler d’abord ?** Près d’un étudiant sur trois abandonne, et une équipe ne peut en suivre que 200 par semestre, sur 4 400. Chaque appel passé à la mauvaise personne, c’est un étudiant que personne n’a joint.
 
@@ -54,7 +54,7 @@ J’écris les limites comme elles sont. J’en assume certaines, je travaille s
 
 ### Ruins Wrath
 
-<img src="images/tag-jeu-fr.webp" alt="Jeu vidéo" height="24"> <img src="images/tag-trois.webp" alt="3D" height="24"> <img src="images/tag-perso-fr.webp" alt="Projet personnel" height="24"> <img src="images/tag-ligne-fr.webp" alt="En ligne" height="24"> <img src="images/tag-cours-fr.webp" alt="En cours" height="24">
+<picture><img src="images/tag-jeu-fr.webp" alt="Jeu vidéo" height="24"></picture> <picture><img src="images/tag-trois.webp" alt="3D" height="24"></picture> <picture><img src="images/tag-perso-fr.webp" alt="Projet personnel" height="24"></picture> <picture><img src="images/tag-ligne-fr.webp" alt="En ligne" height="24"></picture> <picture><img src="images/tag-cours-fr.webp" alt="En cours" height="24"></picture>
 
 **Une ville en fête se change en pierre, et toi tu cours devant.** Un jeu d’action en 3D qui s’ouvre dans un onglet, gratuit, sans rien installer : huit chapitres, cinq titans, des duels contre sept maîtres. J’en suis l’auteur et le réalisateur, Claude écrit le code sous ma direction.
 
@@ -73,7 +73,7 @@ J’écris les limites comme elles sont. J’en assume certaines, je travaille s
 <td width="50%" valign="top">
 <a href="https://rafael-app.vercel.app"><img src="images/institut-rafael.webp" alt="Institut Rafaël" width="100%"></a><br>
 <b>Institut Rafaël</b><br>
-<img src="images/tag-equipe-fr.webp" alt="Projet d’équipe" height="24"> <img src="images/tag-sante-fr.webp" alt="Santé" height="24"> <img src="images/tag-web-fr.webp" alt="Application web" height="24"><br><br>
+<picture><img src="images/tag-equipe-fr.webp" alt="Projet d’équipe" height="24"></picture> <picture><img src="images/tag-sante-fr.webp" alt="Santé" height="24"></picture> <picture><img src="images/tag-web-fr.webp" alt="Application web" height="24"></picture><br><br>
 Un espace commun pour des patients atteints de maladies chroniques et ceux qui les accompagnent. J’en ai fait le design et le portail patient, dans une équipe où un seul contrôle raté bloque ton travail.<br><br>
 <i>Limite&nbsp;: des patients inventés seulement. Les vrais demandent d’abord un hébergement certifié.</i><br><br>
 <a href="https://rafael-app.vercel.app">Démo</a> · <a href="https://github.com/alajemba-vik/rafael-patient-journey">Code</a>
@@ -81,7 +81,7 @@ Un espace commun pour des patients atteints de maladies chroniques et ceux qui l
 <td width="50%" valign="top">
 <a href="https://gradeeting.netlify.app"><img src="images/gradeeting.webp" alt="Gradeeting" width="100%"></a><br>
 <b>Gradeeting</b><br>
-<img src="images/tag-etudiants-fr.webp" alt="Vie étudiante" height="24"> <img src="images/tag-web-fr.webp" alt="Application web" height="24"> <img src="images/tag-ligne-fr.webp" alt="En ligne" height="24"><br><br>
+<picture><img src="images/tag-etudiants-fr.webp" alt="Vie étudiante" height="24"></picture> <picture><img src="images/tag-web-fr.webp" alt="Application web" height="24"></picture> <picture><img src="images/tag-ligne-fr.webp" alt="En ligne" height="24"></picture><br><br>
 Arriver dans une école où l’on ne connaît personne, c’est dur. Ici, 42 volontaires se présentent, et on brise la glace avec un mot anonyme et relu, ou un mini-jeu. Plus de 1 000 visites, sur le serveur du bureau des étudiants.<br><br>
 <i>Limite&nbsp;: rien ne freine encore les envois en masse, à part la relecture. À corriger.</i><br><br>
 <a href="https://gradeeting.netlify.app">Site</a> · <a href="https://github.com/Keogo811/gradeeting">Code</a>
@@ -91,7 +91,7 @@ Arriver dans une école où l’on ne connaît personne, c’est dur. Ici, 42 vo
 <td width="50%" valign="top">
 <a href="https://kaion-mauve.vercel.app"><img src="images/kaion.webp" alt="Kaion" width="100%"></a><br>
 <b>Kaion</b><br>
-<img src="images/tag-musique-fr.webp" alt="Musique" height="24"> <img src="images/tag-web-fr.webp" alt="Application web" height="24"> <img src="images/tag-perso-fr.webp" alt="Projet personnel" height="24"> <img src="images/tag-ligne-fr.webp" alt="En ligne" height="24"><br><br>
+<picture><img src="images/tag-musique-fr.webp" alt="Musique" height="24"></picture> <picture><img src="images/tag-web-fr.webp" alt="Application web" height="24"></picture> <picture><img src="images/tag-perso-fr.webp" alt="Projet personnel" height="24"></picture> <picture><img src="images/tag-ligne-fr.webp" alt="En ligne" height="24"></picture><br><br>
 Le lecteur de musique que je voulais, sans publicité. Chaque chanson fait pousser un lycoris dessiné par son propre son, et la rive en dessous est la chanson entière. Les paroles suivent la voix, avec traduction et romaji.<br><br>
 <i>Limite&nbsp;: 1 Go de stockage gratuit, environ 190 morceaux. Assumée : zéro budget, c’était la règle.</i><br><br>
 <a href="https://kaion-mauve.vercel.app">Écouter</a> · <a href="https://github.com/Keogo811/kaion">Code</a>
@@ -99,7 +99,7 @@ Le lecteur de musique que je voulais, sans publicité. Chaque chanson fait pouss
 <td width="50%" valign="top">
 <a href="https://kriegsenki.keogo.workers.dev"><img src="images/krieg-senki.webp" alt="Krieg Senki" width="100%"></a><br>
 <b>Krieg Senki</b><br>
-<img src="images/tag-ecriture-fr.webp" alt="Écriture" height="24"> <img src="images/tag-web-fr.webp" alt="Application web" height="24"> <img src="images/tag-perso-fr.webp" alt="Projet personnel" height="24"> <img src="images/tag-ligne-fr.webp" alt="En ligne" height="24"><br><br>
+<picture><img src="images/tag-ecriture-fr.webp" alt="Écriture" height="24"></picture> <picture><img src="images/tag-web-fr.webp" alt="Application web" height="24"></picture> <picture><img src="images/tag-perso-fr.webp" alt="Projet personnel" height="24"></picture> <picture><img src="images/tag-ligne-fr.webp" alt="En ligne" height="24"></picture><br><br>
 Des jumeaux traversent les siècles et les guerres. J’écris leur histoire, et j’ai construit le lieu où elle se lit : une frise, des réglages de lecture, et un atelier d’écriture où chaque version se récupère.<br><br>
 <i>Limite&nbsp;: vérifié à la main à chaque étape, pas encore de tests automatiques. À corriger.</i><br><br>
 <a href="https://kriegsenki.keogo.workers.dev">Lire</a> · <a href="https://github.com/Keogo811/kriegsenki">Code</a>
@@ -109,7 +109,7 @@ Des jumeaux traversent les siècles et les guerres. J’écris leur histoire, et
 <td width="50%" valign="top">
 <a href="https://peasant-form.vercel.app"><img src="images/peasant-form.webp" alt="Peasant Form" width="100%"></a><br>
 <b>Peasant Form</b><br>
-<img src="images/tag-web-fr.webp" alt="Application web" height="24"> <img src="images/tag-donnees-fr.webp" alt="Données" height="24"> <img src="images/tag-perso-fr.webp" alt="Projet personnel" height="24"> <img src="images/tag-ligne-fr.webp" alt="En ligne" height="24"><br><br>
+<picture><img src="images/tag-web-fr.webp" alt="Application web" height="24"></picture> <picture><img src="images/tag-donnees-fr.webp" alt="Données" height="24"></picture> <picture><img src="images/tag-perso-fr.webp" alt="Projet personnel" height="24"></picture> <picture><img src="images/tag-ligne-fr.webp" alt="En ligne" height="24"></picture><br><br>
 Marre de Google Forms ? Moi aussi. Sept thèmes, du japonais au byzantin, et un tableau de bord avec médiane, écart-type, radar et nuage de mots, dessinés sans bibliothèque de graphiques.<br><br>
 <i>Limite&nbsp;: pas encore de « mot de passe oublié ». À corriger.</i><br><br>
 <a href="https://peasant-form.vercel.app">Essayer</a> · <a href="https://github.com/Keogo811/peasant-form">Code</a>
@@ -117,7 +117,7 @@ Marre de Google Forms ? Moi aussi. Sept thèmes, du japonais au byzantin, et un
 <td width="50%" valign="top">
 <a href="https://github.com/Keogo811/bubble-up"><img src="images/bubble-up.webp" alt="Bubble Up" width="100%"></a><br>
 <b>Bubble Up</b><br>
-<img src="images/tag-asso-fr.webp" alt="Bénévolat" height="24"> <img src="images/tag-web-fr.webp" alt="Application web" height="24"> <img src="images/tag-cours-fr.webp" alt="En cours" height="24"><br><br>
+<picture><img src="images/tag-asso-fr.webp" alt="Bénévolat" height="24"></picture> <picture><img src="images/tag-web-fr.webp" alt="Application web" height="24"></picture> <picture><img src="images/tag-cours-fr.webp" alt="En cours" height="24"></picture><br><br>
 Le site d’une association de jeu parisienne : événements, profils, discussion en direct. Mon premier design était fade, le deuxième réservé aux initiés. J’ai jeté les deux, et le troisième est resté.<br><br>
 <i>Limite&nbsp;: pas encore en ligne, et son jeu de rencontres tourne sur des profils fictifs.</i><br><br>
 <a href="https://github.com/Keogo811/bubble-up">Code</a>
@@ -127,7 +127,7 @@ Le site d’une association de jeu parisienne : événements, profils, discussi
 <td width="50%" valign="top">
 <a href="https://keogo811.github.io/Low-Ruins/"><img src="images/low-ruins.webp" alt="Low Ruins" width="100%"></a><br>
 <b>Low Ruins</b><br>
-<img src="images/tag-jeu-fr.webp" alt="Jeu vidéo" height="24"> <img src="images/tag-horreur-fr.webp" alt="Horreur" height="24"> <img src="images/tag-trois.webp" alt="3D" height="24"> <img src="images/tag-fini-fr.webp" alt="Terminé" height="24"><br><br>
+<picture><img src="images/tag-jeu-fr.webp" alt="Jeu vidéo" height="24"></picture> <picture><img src="images/tag-horreur-fr.webp" alt="Horreur" height="24"></picture> <picture><img src="images/tag-trois.webp" alt="3D" height="24"></picture> <picture><img src="images/tag-fini-fr.webp" alt="Terminé" height="24"></picture><br><br>
 Le ciel s’est brisé comme un miroir, et ta petite sœur est quelque part dessous. Horreur à la première personne, cinq arcs, deux fins. Je dirigeais, une IA écrivait le code : deux jours, dix-sept versions.<br><br>
 <i>Limite&nbsp;: sur ordinateur seulement, clavier et souris. Assumée.</i><br><br>
 <a href="https://keogo811.github.io/Low-Ruins/">Jouer</a> · <a href="https://github.com/Keogo811/Low-Ruins">Code</a>
@@ -135,7 +135,7 @@ Le ciel s’est brisé comme un miroir, et ta petite sœur est quelque part dess
 <td width="50%" valign="top">
 <a href="https://keogo811.github.io/La_Colonie/"><img src="images/la-colonie.webp" alt="La Colonie" width="100%"></a><br>
 <b>La Colonie</b><br>
-<img src="images/tag-jeu-fr.webp" alt="Jeu vidéo" height="24"> <img src="images/tag-pixel.webp" alt="Pixel art" height="24"> <img src="images/tag-roman-fr.webp" alt="Tiré de mon roman" height="24"> <img src="images/tag-cours-fr.webp" alt="En cours" height="24"><br><br>
+<picture><img src="images/tag-jeu-fr.webp" alt="Jeu vidéo" height="24"></picture> <picture><img src="images/tag-pixel.webp" alt="Pixel art" height="24"></picture> <picture><img src="images/tag-roman-fr.webp" alt="Tiré de mon roman" height="24"></picture> <picture><img src="images/tag-cours-fr.webp" alt="En cours" height="24"></picture><br><br>
 Tu élèves l’héritière d’un duché que tu es venue trahir. Tout ce que tu lui apprends, elle le refera un jour à sa façon. Quinze chapitres, et chaque image est dessinée par le code.<br><br>
 <i>Limite&nbsp;: une de ses routes est en attente, et les portraits définitifs restent à faire.</i><br><br>
 <a href="https://keogo811.github.io/La_Colonie/">Jouer</a> · <a href="https://github.com/Keogo811/La_Colonie">Code</a>
