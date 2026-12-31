@@ -87,6 +87,24 @@ I write the limits as they are. Some I accept, the others I am working on: every
 
 </td></tr></table>
 
+<table><tr><td>
+<a href="https://keogo811.github.io/Strategos-Senki/"><img src="images/strategos-senki.webp" alt="Io and Ia face to face before elephants, then a cavalry charge and the battle of Tunis seen from above" width="100%"></a>
+
+### Strategos Senki
+
+<picture><img src="images/tag-jeu-en.webp" alt="Video game" height="24"></picture> <picture><img src="images/tag-ia-en.webp" alt="AI" height="24"></picture> <picture><img src="images/tag-perso-en.webp" alt="Personal project" height="24"></picture> <picture><img src="images/tag-ligne-en.webp" alt="Online" height="24"></picture> <picture><img src="images/tag-cours-en.webp" alt="In progress" height="24"></picture>
+
+**You give your orders. Then you watch, and can change nothing.** An ancient strategy game, free, in a browser tab, in French: 28 battles, three campaigns, ten nations. Across the field, Io or Ia, the twins from my books, plans at the same time as you. I am its author and director, Claude writes the code under my direction.
+
+**Key decision:** no health points, no magic bonus. A unit has men, ranks, breath and courage, and a battle is won by making the other side run. History and my books are never mixed: every rule says whether it comes from a source or from us.
+
+*Measured, and written down anyway:* two neural networks help the machine, but they only draw level with the hand-written rules. It needs a computer and a mouse.
+
+<a href="https://keogo811.github.io/Strategos-Senki/">Play</a> · <a href="https://github.com/Keogo811/Strategos-Senki">Code</a> · <a href="https://github.com/Keogo811/Strategos-Senki/blob/main/DECISIONS.md">Decisions (in French)</a><br>
+<sub>Scenery behind the twins: models from <a href="https://play0ad.com">0 A.D.</a>, © Wildfire Games, CC BY-SA 3.0.</sub>
+
+</td></tr></table>
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -171,7 +189,7 @@ You raise the heir of a duchy you came to betray. Everything you teach her, she 
 | **Back end and databases** | Flask, FastAPI, SQL, PostgreSQL (Supabase, Neon), Firebase, Vercel Functions | Access rules on every row, accounts, moderation. *Gradeeting, Krieg Senki, Peasant Form, Institut Rafaël* |
 | **Front end** | JavaScript, TypeScript, React, Vite, HTML, CSS, SVG, Web Audio | A player that works offline, charts without a library, sites in two languages. *Kaion, Peasant Form* |
 | **3D and images** | Three.js, WebGL, Canvas, Blender driven by Python, pixel art drawn by code | 3D games, a pixel art novel, faces that react to words. *Ruins Wrath, Low Ruins Remastered, La Colonie, AEGINS* |
-| **Shipping** | Git, pull requests, GitHub Actions, pytest, Playwright, Oxlint, Docker, Vercel, Cloudflare, Netlify, Render, GitHub Pages | 9 projects anyone can open right now, all on free plans. |
+| **Shipping** | Git, pull requests, GitHub Actions, pytest, Playwright, Oxlint, Docker, Vercel, Cloudflare, Netlify, Render, GitHub Pages | 10 projects anyone can open right now, all on free plans. |
 | **Working with people** | Interface design, writing, code review, French, English (C1) | A design system for a health app, a team of students, an association. *Institut Rafaël, Bubble Up* |
 
 <h3 align="center">An internship, a project, or just an arc you liked?</h3>

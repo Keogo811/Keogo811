@@ -87,6 +87,24 @@ J’écris les limites comme elles sont. J’en assume certaines, je travaille s
 
 </td></tr></table>
 
+<table><tr><td>
+<a href="https://keogo811.github.io/Strategos-Senki/"><img src="images/strategos-senki.webp" alt="Io et Ia face à face devant des éléphants, puis une charge de cavalerie et la bataille de Tunis vues du ciel" width="100%"></a>
+
+### Strategos Senki
+
+<picture><img src="images/tag-jeu-fr.webp" alt="Jeu vidéo" height="24"></picture> <picture><img src="images/tag-ia-fr.webp" alt="IA" height="24"></picture> <picture><img src="images/tag-perso-fr.webp" alt="Projet personnel" height="24"></picture> <picture><img src="images/tag-ligne-fr.webp" alt="En ligne" height="24"></picture> <picture><img src="images/tag-cours-fr.webp" alt="En cours" height="24"></picture>
+
+**Tu donnes tes ordres. Puis tu regardes, sans pouvoir rien changer.** Un jeu de stratégie antique, gratuit, dans un onglet : 28 batailles, trois campagnes, dix nations. En face, Io ou Ia, les jumeaux de mes livres, planifie en même temps que toi. J’en suis l’auteur et le réalisateur, Claude écrit le code sous ma direction.
+
+**Décision clé&nbsp;:** pas de points de vie, aucun bonus magique. Une troupe a des hommes, des rangs, du souffle et du courage, et une bataille se gagne en faisant fuir l’autre. L’histoire et mes livres ne se mélangent jamais : chaque règle dit si elle vient d’une source ou de nous.
+
+*Mesuré, et écrit quand même&nbsp;:* deux réseaux de neurones aident la machine, mais ils ne font que jeu égal avec les règles écrites à la main. Il faut un ordinateur et une souris.
+
+<a href="https://keogo811.github.io/Strategos-Senki/">Jouer</a> · <a href="https://github.com/Keogo811/Strategos-Senki">Code</a> · <a href="https://github.com/Keogo811/Strategos-Senki/blob/main/DECISIONS.md">Décisions</a><br>
+<sub>Décor des jumeaux : modèles de <a href="https://play0ad.com">0 A.D.</a>, © Wildfire Games, CC BY-SA 3.0.</sub>
+
+</td></tr></table>
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -171,7 +189,7 @@ Tu élèves l’héritière d’un duché que tu es venue trahir. Tout ce que tu
 | **Serveur et bases de données** | Flask, FastAPI, SQL, PostgreSQL (Supabase, Neon), Firebase, Vercel Functions | Des règles d’accès sur chaque ligne, des comptes, de la modération. *Gradeeting, Krieg Senki, Peasant Form, Institut Rafaël* |
 | **Interface** | JavaScript, TypeScript, React, Vite, HTML, CSS, SVG, Web Audio | Un lecteur qui marche hors ligne, des graphiques sans bibliothèque, des sites en deux langues. *Kaion, Peasant Form* |
 | **3D et image** | Three.js, WebGL, Canvas, Blender piloté en Python, pixel art dessiné par le code | Des jeux en 3D, un roman en pixel art, des visages qui réagissent aux mots. *Ruins Wrath, Low Ruins Remastered, La Colonie, AEGINS* |
-| **Mettre en ligne** | Git, pull requests, GitHub Actions, pytest, Playwright, Oxlint, Docker, Vercel, Cloudflare, Netlify, Render, GitHub Pages | 9 projets que n’importe qui peut ouvrir maintenant, tous sur des offres gratuites. |
+| **Mettre en ligne** | Git, pull requests, GitHub Actions, pytest, Playwright, Oxlint, Docker, Vercel, Cloudflare, Netlify, Render, GitHub Pages | 10 projets que n’importe qui peut ouvrir maintenant, tous sur des offres gratuites. |
 | **Travailler avec d’autres** | Design d’interface, écriture, relecture de code, français, anglais (C1) | Une charte graphique pour une application de santé, une équipe d’étudiants, une association. *Institut Rafaël, Bubble Up* |
 
 <h3 align="center">Un stage, un projet, ou juste un arc qui t’a plu ?</h3>
